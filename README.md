@@ -75,3 +75,11 @@
     <img alt="github-snake" src="https://raw.githubusercontent.com/0xWarrenRex/0xWarrenRex/output/github-snake-dark.svg" width="100%" />
   </picture>
 </div>
+
+<br />
+<img src="./assets/divider.svg" width="100%" />
+<br />
+
+<div align="center">
+  <img src="./assets/mario-runner.svg" alt="0xWarrenRex Mario Runner" width="100%" />
+</div>
