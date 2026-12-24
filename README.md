@@ -48,7 +48,7 @@
 <br />
 
 <div align="center">
-  <img src="./assets/mario-v4.svg" alt="0xWarrenRex Mario Runner" width="100%" />
+  <img src="./assets/mario-v5.svg" alt="0xWarrenRex Mario Runner" width="100%" />
 </div>
 
 <br />
