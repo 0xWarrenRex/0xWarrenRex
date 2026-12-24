@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260">
+  <defs>
+    <linearGradient id="bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC" />
+      <stop offset="50%" stop-color="#F1F5F9" />
+      <stop offset="100%" stop-color="#E2E8F0" />
+    </linearGradient>
+
+    <linearGradient id="cobalt-grad-l" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0066FF" />
+      <stop offset="100%" stop-color="#0044CC" />
+    </linearGradient>
+
+    <linearGradient id="cyan-grad-l" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0EA5E9" />
+      <stop offset="100%" stop-color="#22D3EE" />
+    </linearGradient>
+
+    <filter id="soft-shadow" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.16" />
+    </filter>
+
+    <pattern id="grid-l" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#CBD5E1" stroke-width="0.6" stroke-opacity="0.5" />
+    </pattern>
+  </defs>
+
+  <rect width="900" height="260" rx="16" fill="url(#bg-light)" />
+  <rect width="900" height="260" rx="16" fill="url(#grid-l)" />
+  <rect x="1" y="1" width="898" height="258" rx="15" fill="none" stroke="#CBD5E1" stroke-width="1.5" />
+
+  <!-- Geometric 0xWR Monogram -->
+  <g transform="translate(85, 58) scale(1.05)" filter="url(#soft-shadow)">
+    <polygon points="32,12 72,12 92,48 72,84 32,84 12,48" fill="none" stroke="url(#cobalt-grad-l)" stroke-width="14" stroke-linejoin="round" />
+    <line x1="68" y1="84" x2="104" y2="12" stroke="url(#cyan-grad-l)" stroke-width="14" stroke-linecap="round" />
+    <polyline points="94,32 116,84 136,42 156,84 176,32" fill="none" stroke="url(#cobalt-grad-l)" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 164,12 L 198,12 C 216,12 224,26 216,42 C 210,54 194,56 178,56" fill="none" stroke="url(#cobalt-grad-l)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+    <line x1="184" y1="54" x2="218" y2="84" stroke="url(#cyan-grad-l)" stroke-width="14" stroke-linecap="round" />
+  </g>
+
+  <!-- Brand Title -->
+  <g transform="translate(365, 118)">
+    <text x="0" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="-1">
+      <tspan fill="#0066FF">0x</tspan><tspan fill="#0F172A">WarrenRex</tspan>
+    </text>
+
+    <text x="2" y="34" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="15" fill="#475569">
+      <tspan fill="#0066FF">&gt;_</tspan> Systems · Security · Clean Architecture
+    </text>
+
+    <g transform="translate(2, 54)">
+      <rect width="210" height="26" rx="13" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+      <circle cx="16" cy="13" r="4" fill="#0066FF">
+        <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite" />
+      </circle>
+      <text x="28" y="17" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" fill="#1E293B">
+        Building &amp; Shipping Code
+      </text>
+    </g>
+  </g>
+</svg>

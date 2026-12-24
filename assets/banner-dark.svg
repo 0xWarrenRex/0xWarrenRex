@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090D16" />
+      <stop offset="50%" stop-color="#0D1424" />
+      <stop offset="100%" stop-color="#090D16" />
+    </linearGradient>
+
+    <!-- Logo Cobalt to Cyan Gradients -->
+    <linearGradient id="cobalt-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0066FF" />
+      <stop offset="100%" stop-color="#0044CC" />
+    </linearGradient>
+
+    <linearGradient id="cyan-grad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0EA5E9" />
+      <stop offset="100%" stop-color="#22D3EE" />
+    </linearGradient>
+
+    <!-- Animated Sweep Gradient -->
+    <linearGradient id="sweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0" />
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0" />
+      <animateTransform attributeName="gradientTransform" type="translate" from="-1 0" to="2 0" dur="4s" repeatCount="indefinite" />
+    </linearGradient>
+
+    <!-- Subtle Glow -->
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+
+    <!-- Grid Pattern -->
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#1E293B" stroke-width="0.6" stroke-opacity="0.45" />
+    </pattern>
+  </defs>
+
+  <!-- Base & Grid -->
+  <rect width="900" height="260" rx="16" fill="url(#bg-dark)" />
+  <rect width="900" height="260" rx="16" fill="url(#grid)" />
+
+  <!-- Outer Subtle Border -->
+  <rect x="1" y="1" width="898" height="258" rx="15" fill="none" stroke="#1E293B" stroke-width="1.5" />
+  <rect x="1" y="1" width="898" height="258" rx="15" fill="none" stroke="url(#sweep)" stroke-width="1.5" opacity="0.6" />
+
+  <!-- Ambient Glow Orbs -->
+  <circle cx="220" cy="130" r="95" fill="#0066FF" opacity="0.08" filter="url(#glow)" />
+  <circle cx="280" cy="110" r="70" fill="#22D3EE" opacity="0.06" filter="url(#glow)" />
+
+  <!-- Geometric 0xWR Monogram (Inspired by user's 3D Logo) -->
+  <g transform="translate(85, 58) scale(1.05)" filter="url(#glow)">
+    <!-- Left Hexagon ('0') -->
+    <polygon points="32,12 72,12 92,48 72,84 32,84 12,48" fill="none" stroke="url(#cobalt-grad)" stroke-width="14" stroke-linejoin="round" />
+    <!-- Cyan Diagonal Slash ('x' / connector) -->
+    <line x1="68" y1="84" x2="104" y2="12" stroke="url(#cyan-grad)" stroke-width="14" stroke-linecap="round" />
+    <!-- Center 'W' -->
+    <polyline points="94,32 116,84 136,42 156,84 176,32" fill="none" stroke="url(#cobalt-grad)" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" />
+    <!-- Right 'R' Arch & Leg -->
+    <path d="M 164,12 L 198,12 C 216,12 224,26 216,42 C 210,54 194,56 178,56" fill="none" stroke="url(#cobalt-grad)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+    <line x1="184" y1="54" x2="218" y2="84" stroke="url(#cyan-grad)" stroke-width="14" stroke-linecap="round" />
+  </g>
+
+  <!-- Brand Title -->
+  <g transform="translate(365, 118)">
+    <text x="0" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="-1">
+      <tspan fill="#0066FF">0x</tspan><tspan fill="#F8FAFC">Warren</tspan><tspan fill="#22D3EE">Rex</tspan>
+    </text>
+
+    <!-- Subtitle / Terminal Prompt -->
+    <text x="2" y="34" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="15" fill="#94A3B8">
+      <tspan fill="#22D3EE">&gt;_</tspan> Systems · Security · Clean Architecture
+    </text>
+
+    <!-- Status Pill -->
+    <g transform="translate(2, 54)">
+      <rect width="210" height="26" rx="13" fill="#0F172A" stroke="#1E293B" stroke-width="1" />
+      <circle cx="16" cy="13" r="4" fill="#22D3EE">
+        <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite" />
+      </circle>
+      <text x="28" y="17" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" fill="#CBD5E1">
+        Building &amp; Shipping Code
+      </text>
+    </g>
+  </g>
+</svg>
