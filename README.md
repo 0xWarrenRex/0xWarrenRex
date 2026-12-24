@@ -46,6 +46,12 @@
 </div>
 
 <br />
+
+<div align="center">
+  <img src="./assets/mario-runner.svg" alt="0xWarrenRex Mario Runner" width="100%" />
+</div>
+
+<br />
 <img src="./assets/divider.svg" width="100%" />
 <br />
 
@@ -53,8 +59,8 @@
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=0xWarrenRex&show_icons=true&title_color=22D3EE&icon_color=0066FF&text_color=CBD5E1&bg_color=0D1117&border_color=1E293B&hide_border=false" alt="0xWarrenRex GitHub Stats" />
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xWarrenRex&layout=compact&title_color=22D3EE&text_color=CBD5E1&bg_color=0D1117&border_color=1E293B&hide_border=false" alt="Top Languages" />
+<img width="430" src="https://github-readme-stats.vercel.app/api?username=0xWarrenRex&show_icons=true&title_color=22D3EE&icon_color=0066FF&text_color=CBD5E1&bg_color=0D1117&border_color=1E293B&hide_border=false" alt="0xWarrenRex GitHub Stats" />
+<img width="305" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xWarrenRex&layout=compact&title_color=22D3EE&text_color=CBD5E1&bg_color=0D1117&border_color=1E293B&hide_border=false" alt="Top Languages" />
 
 <br /><br />
 
@@ -74,12 +80,4 @@
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/0xWarrenRex/0xWarrenRex/output/github-snake.svg" />
     <img alt="github-snake" src="https://raw.githubusercontent.com/0xWarrenRex/0xWarrenRex/output/github-snake-dark.svg" width="100%" />
   </picture>
-</div>
-
-<br />
-<img src="./assets/divider.svg" width="100%" />
-<br />
-
-<div align="center">
-  <img src="./assets/mario-runner.svg" alt="0xWarrenRex Mario Runner" width="100%" />
 </div>
