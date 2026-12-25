@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Original 0xWarrenRex Logo -->
-<img src="https://raw.githubusercontent.com/0xWarrenRex/0xWarrenRex/main/assets/logo.png" alt="0xWarrenRex Logo" width="520" />
+<img src="https://raw.githubusercontent.com/0xWarrenRex/0xWarrenRex/main/assets/0xwarrenrex-logo.png" alt="0xWarrenRex Logo" width="520" />
 
 <br />
 
