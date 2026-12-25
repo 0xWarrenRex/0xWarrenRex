@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Original 0xWarrenRex Logo -->
-<img src="https://raw.githubusercontent.com/0xWarrenRex/0xWarrenRex/main/assets/0xwarrenrex-logo.png" alt="0xWarrenRex Logo" width="520" />
+<img src="https://cdn.jsdelivr.net/gh/0xWarrenRex/0xWarrenRex@main/assets/0xwarrenrex-logo.png" alt="0xWarrenRex Logo" width="520" />
 
 <br />
 
@@ -21,7 +21,7 @@
 </div>
 
 <br />
-<img src="./assets/divider.svg" width="100%" />
+<img src="https://cdn.jsdelivr.net/gh/0xWarrenRex/0xWarrenRex@main/assets/divider.svg" width="100%" />
 <br />
 
 ### `>_` About Me
@@ -48,11 +48,11 @@
 <br />
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/0xWarrenRex/0xWarrenRex/main/assets/mario-v5.svg" alt="0xWarrenRex Mario Runner" width="100%" />
+  <img src="https://cdn.jsdelivr.net/gh/0xWarrenRex/0xWarrenRex@main/assets/mario-v5.svg" alt="0xWarrenRex Mario Runner" width="100%" />
 </div>
 
 <br />
-<img src="./assets/divider.svg" width="100%" />
+<img src="https://cdn.jsdelivr.net/gh/0xWarrenRex/0xWarrenRex@main/assets/divider.svg" width="100%" />
 <br />
 
 ### `>_` GitHub Analytics
@@ -69,15 +69,15 @@
 </div>
 
 <br />
-<img src="./assets/divider.svg" width="100%" />
+<img src="https://cdn.jsdelivr.net/gh/0xWarrenRex/0xWarrenRex@main/assets/divider.svg" width="100%" />
 <br />
 
 ### `>_` Contribution Graph
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/0xWarrenRex/0xWarrenRex/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/0xWarrenRex/0xWarrenRex/output/github-snake.svg" />
-    <img alt="github-snake" src="https://raw.githubusercontent.com/0xWarrenRex/0xWarrenRex/output/github-snake-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/0xWarrenRex/0xWarrenRex@output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/0xWarrenRex/0xWarrenRex@output/github-snake.svg" />
+    <img alt="github-snake" src="https://cdn.jsdelivr.net/gh/0xWarrenRex/0xWarrenRex@output/github-snake-dark.svg" width="100%" />
   </picture>
 </div>
