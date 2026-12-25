@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Original 0xWarrenRex Logo -->
-<img src="./assets/logo.png" alt="0xWarrenRex Logo" width="520" />
+<img src="https://raw.githubusercontent.com/0xWarrenRex/0xWarrenRex/main/assets/logo.png" alt="0xWarrenRex Logo" width="520" />
 
 <br />
 
@@ -48,7 +48,7 @@
 <br />
 
 <div align="center">
-  <img src="./assets/mario-v5.svg" alt="0xWarrenRex Mario Runner" width="100%" />
+  <img src="https://raw.githubusercontent.com/0xWarrenRex/0xWarrenRex/main/assets/mario-v5.svg" alt="0xWarrenRex Mario Runner" width="100%" />
 </div>
 
 <br />
